@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Bitcount Grid Double', sans-serif; /* Using your imported font */
+    line-height: 1.6;
+    color: #992020;
+    background-color: #acaccf;
+}
+ul{
+    list-style-type: none;
+}
+.header{
+    background: #272727;
+    padding: 1rem 10%;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    position:sticky;
+
+    
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Logo{
+    font-size: 3rem;
+    font-weight: bold;
+    color: #f5f5f5;
+    
+}
+.Logo span{
+    color: rgb(184, 47, 150);
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+   
+}
+.nav-links a{
+    color: aliceblue;
+    font-size: 1.2rem;
+    text-decoration: none;
+
+}
+.nav-links a:hover{
+    color: rgb(184, 47, 150)    ;
+
+}
+.btn-secondary{
+    background-color: black;
+    padding: 0.5rem 1.2rem;
+    border-radius: 5px;
+    
+} 
+.btn-secondary a:hover{
+    background-color: rgb(60, 63, 63);
+}
+.hero{
+ height: 80vh;
+ display:flex;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+ background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);  
+}
+.hero-content h1{
+    font-size: 100px;
+}
+.hero-btns{
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+.primary-btn{
+    background-color: rgb(184, 47, 150);
+    color: #fff;
+    padding: 0.5rem 1.2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-family: 'Bitcount Grid Double', sans-serif;
+}
+.secondary-btn{
+    background-color: black;
+    color: #fff;
+    padding: 0.5rem 1.2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-family: 'Bitcount Grid Double', sans-serif;
+}
+.footer{
+    background: #222;
+    color: #fff;
+    padding: 0.5rem 12%;
+    text-align: center;
+}
+.footer-content{
+    text-shadow: #f5f5f5;
+    font-weight: 700;
+    
+}
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.footer-links a{
+    color: #f5f5f5;
+    text-decoration: underline;
+}
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 50px; 
+    }
+}
